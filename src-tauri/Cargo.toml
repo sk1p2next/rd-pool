@@ -1,0 +1,34 @@
+[package]
+name = "rd-pool"
+version = "0.1.0"
+description = "Team jump host pool for Windows Remote Desktop"
+authors = ["RD Pool Contributors"]
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "rd_pool_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+csv = "1"
+base64 = "0.22"
+uuid = { version = "1", features = ["v4"] }
+encoding_rs = "0.8"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_Security_Credentials",
+  "Win32_Security_Cryptography",
+  "Win32_System_RemoteDesktop",
+] }

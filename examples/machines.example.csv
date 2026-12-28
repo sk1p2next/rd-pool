@@ -1,0 +1,4 @@
+ip,username,password,name,remark
+192.0.2.10,Administrator,Example-Pass-01,研发跳板 A,示例数据，请替换为真实机器
+192.0.2.11,Administrator,Example-Pass-02,研发跳板 B,示例数据，请替换为真实机器
+198.51.100.20,Administrator,"Example,Pass-03",测试跳板 C,密码含逗号时需使用双引号包裹

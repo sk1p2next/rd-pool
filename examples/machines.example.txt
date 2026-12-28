@@ -1,0 +1,5 @@
+# 每行：IP 用户名 密码 [名称] [备注]
+# 以 # 开头的行为注释；密码中若包含空格请改用 CSV 或 JSON 格式
+192.0.2.10 Administrator Example-Pass-01 研发跳板A 示例数据
+192.0.2.11 Administrator Example-Pass-02 研发跳板B 示例数据
+198.51.100.20 Administrator Example-Pass-03 测试跳板C 示例数据

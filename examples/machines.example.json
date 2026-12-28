@@ -1,0 +1,23 @@
+[
+  {
+    "ip": "192.0.2.10",
+    "username": "Administrator",
+    "password": "Example-Pass-01",
+    "name": "研发跳板 A",
+    "remark": "示例数据，请替换为真实机器"
+  },
+  {
+    "ip": "192.0.2.11",
+    "username": "Administrator",
+    "password": "Example-Pass-02",
+    "name": "研发跳板 B",
+    "remark": "示例数据，请替换为真实机器"
+  },
+  {
+    "ip": "198.51.100.20",
+    "username": "Administrator",
+    "password": "Example,Pass-03",
+    "name": "测试跳板 C",
+    "remark": "示例数据，请替换为真实机器"
+  }
+]
